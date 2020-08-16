@@ -130,7 +130,7 @@ In the next block of code, we see reference to a local function variable (`var_4
 ![](images/debug_btuchi_ida_4.png)
 ![](images/debug_btuchi_ida_5.png)
 
-Here we can see that the pointer stored at `word_31F50` is a pointer to a memory area equal to the # of lines on the system * 1200. We can assume that this is most likely a data area dedicates to storing user information for each potential user on each line (assuming each user was in LORD at the same time).
+Here we can see that the pointer stored at `word_31F50` is a pointer to a memory area equal to the # of lines on the system * 1200. We can assume that this is most likely a data area dedicated to storing user information for each potential user on each line (assuming each user was in LORD at the same time).
 
 ![](images/debug_btuchi_ida_6.png)
 
