@@ -4,4 +4,4 @@
    * [appsettings.json](https://github.com/enusbaum/MBBSEmu/wiki/appsettings.json-Configuration-File)
    * [modules.json](https://github.com/enusbaum/MBBSEmu/wiki/modules.json-Configuration-File)
 * Development
-   * [https://github.com/enusbaum/MBBSEmu/wiki/Module-Debugging](Module Debugging)
+   * [Module Debugging](https://github.com/enusbaum/MBBSEmu/wiki/Module-Debugging)
