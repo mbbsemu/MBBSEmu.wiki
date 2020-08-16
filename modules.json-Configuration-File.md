@@ -8,6 +8,8 @@ The modules.json file is a simple JSON file that lists an array of modules with 
 
 **`Path`**: This is the absolute path on the file system to the folder containing the module (Example: `c:\dos\modules\telearena\`). Using this path variable, modules can now live in their own folders vs. having to all be installed in a single directory as MajorBBS/Worldgroup required.
 
+Note: Because the file is JSON, on Windows platforms you must escape the backslash in the path with `\\` (See Below)
+
 # Example File
 
 ```json
