@@ -44,3 +44,17 @@ We can verify the location and disassembly of this instruction by hopping over t
 The routine being registered to `GSBL.btuchi()` is `0002:1409`, so let's start taking a look at how that works.
 
 # Debugging The Routine
+
+We'll want to setup debugging within the x86 Emulator to output not only the decoded x86 Assembly but also the Register values. 
+
+Within the `CpuCore.Tick()` method, there is a section at the top wrapped in a `#if DEBUG` preprocessor directive. We will use this section to set our debugging settings and breakpoints. Because the emulated x86 core is capable of executing millions of instructions per second, we have to be very specific on what we want to debug. Otherwise the console window is flooded with so much information that it's of little use.
+
+![](images/debug_btuchi_cpu_debug.png)
+
+We know the function we want to debug has an entry point address of `0002:1409`, but let's take a look at the disassembly to find where it ends so we know the address range of the function. 
+
+The easiest way to accomplish this within IDA is to use the `Edit Function` tool which gives you the address range of the function you've selected:
+
+![](images/debug_btuchi_ida_editfunction.png)
+
+We can see that the address range for the function passed into `btuchi()` is `02:1409`->`02:1484`. 
