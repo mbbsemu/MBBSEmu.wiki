@@ -57,4 +57,6 @@ The easiest way to accomplish this within IDA is to use the `Edit Function` tool
 
 ![](images/debug_btuchi_ida_editfunction.png)
 
-We can see that the address range for the function passed into `btuchi()` is `02:1409`->`02:1484`. 
+We can see that the address range for the function passed into `btuchi()` is `02:1409`->`02:1484`. We can now set our debug range within `CpuCore.Tick()` and also set a programmatic breakpoint at the end of the function so we can stop our debugging session and take a look at our debug data.
+
+![](images/debug_btuchi_cpu_breakpoint.png)
