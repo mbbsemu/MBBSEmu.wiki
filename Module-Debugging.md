@@ -24,3 +24,5 @@ The majority of Debug messaging within MBBSEmu is wrapped in a `#if DEBUG` prepr
 After starting `RTSLORD` in MBBSEmu and entering the module as a user, we see the following line in the debug log:
 
 `2020-08-16 11:46:14.3331 Info MBBSEmu.HostProcess.ExportedModules.Galgsbl.btuchi Assigned Character Interceptor Routine 0002:1409 to Channel 0`
+
+![](images/debug_btuchi.png)
