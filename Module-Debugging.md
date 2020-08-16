@@ -25,4 +25,14 @@ After starting `RTSLORD` in MBBSEmu and entering the module as a user, we see th
 
 `2020-08-16 11:46:14.3331 Info MBBSEmu.HostProcess.ExportedModules.Galgsbl.btuchi Assigned Character Interceptor Routine 0002:1409 to Channel 0`
 
+Setting a breakpoint in `GSBL.btuchi()` we're able to intercept the call within Visual Studio:
+
 ![](images/debug_btuchi.png)
+
+To find out where the call to `GSBL.btuchi()` is being invoked, we take a look at the Call Stack and move our stack pointer back to the `CpuCore.Tick()` method which is what invoked the API call via an x86 `CALL FAR`:
+
+![](images/debug_btuchi_callstack.png)
+
+While in the `CpuCore.cs` file we can inspect the `_currentInstructionPointer` variable to tell us the address of the current instruction being executed:
+
+![](images/debug_btuchi_currentpointer.png)
