@@ -3,3 +3,5 @@
    * [Command Line Options](https://github.com/enusbaum/MBBSEmu/wiki/Command-Line-Options)
    * [appsettings.json](https://github.com/enusbaum/MBBSEmu/wiki/appsettings.json-Configuration-File)
    * [modules.json](https://github.com/enusbaum/MBBSEmu/wiki/modules.json-Configuration-File)
+* Development
+   * [https://github.com/enusbaum/MBBSEmu/wiki/Module-Debugging](Module Debugging)
