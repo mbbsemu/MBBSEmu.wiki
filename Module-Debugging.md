@@ -36,3 +36,11 @@ To find out where the call to `GSBL.btuchi()` is being invoked, we take a look a
 While in the `CpuCore.cs` file we can inspect the `_currentInstructionPointer` variable to tell us the address of the current instruction being executed:
 
 ![](images/debug_btuchi_currentpointer.png)
+
+We can verify the location and disassembly of this instruction by hopping over to IDA and navigating to the SEGMENT:OFFSET address:
+
+![](images/debug_btuchi_set_ida.png)
+
+The routine being registered to `GSBL.btuchi()` is `0002:1409`, so let's start taking a look at how that works.
+
+# Debugging The Routine
