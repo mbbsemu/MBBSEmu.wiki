@@ -90,7 +90,17 @@ After the FCR begins the actual Btrieve Pages. There are different Page Types wi
 Page Type | Definition |
 ----------|------------|
 Key Page | Contains the absolute offset in the Btrieve file for the specified Key value
+Key Constraint Page | Unused by MBBSEmu
 Data Page | Contains record data
+
+While enumerating through the pages, the best method we've been able to employ to identify Page types is the following:
+_(offsets relative to the start of the Page)_
+
+Page Type | How to Identify |
+----------|------------|
+`Key Pages` | Value `0xFFFFFFFF` at offset `0x8`
+`Key Constraint Pages` | Value `0xAC` at offset `0x6`
+`Data Pages` | Bit 7 set in the byte at offset `0x5`
 
 # Understanding How MajorBBS/Worldgroup uses Btrieve
 
