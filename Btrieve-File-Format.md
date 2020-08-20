@@ -139,4 +139,10 @@ If I wanted to get the most recent user to sign up, I might run a command simila
 
 `int success = GetLastByKey(key: 0, keyValue: null, result: *destinationStruct)`
 
-This would tell the Btrieve engine to get the LAST value (since the key is numeric, highest) in the file for the specified key. This would return to me the user with the highest `userId`
+This would tell the Btrieve engine to get the **LAST** value (since the key is numeric, _highest_) in the file for the specified key. This would return to me the user with the highest `userId`
+
+Btrieve allows MajorBBS/Worldgroup to step through Btrieve records as well relative to the current record. Using the previous query as an example, if I were to execute a query after it similar to:
+
+`int success = GetPreviousByKey(key: 0, keyValue: null, result: *destinationStruct)`
+
+It would return the `Previous` record, which in our query would mean the user with the _second_ highest `userId`
