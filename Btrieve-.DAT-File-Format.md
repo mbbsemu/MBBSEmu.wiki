@@ -131,6 +131,12 @@ Key         Position        Type            Null Values*
 
 What we've done now is define the `STRUCT` for our record, and we've now told Btrieve where the information lives within the record. If I wanted to query the Btrieve engine for the username `foo`, I might run a command similar to:
 
-`int success = GetFirstByKey(key: 1, keyValue: "foo", result: *destinationStruct)`
+`int success = GetByKey(key: 1, keyValue: "foo", result: *destinationStruct)`
 
 After executing this command, `success` would be `1` if the command executed successfully, and my desired struct would now be loaded at `*destinationStruct`. The only **_value_** ever retrieved from a Btrieve query is the `struct` which matched the query criteria. It's then up to the developer to programmatically extract the data needed.
+
+If I wanted to get the most recent user to sign up, I might run a command similar to:
+
+`int success = GetLastByKey(key: 0, keyValue: null, result: *destinationStruct)`
+
+This would tell the Btrieve engine to get the LAST value (since the key is numeric, highest) in the file for the specified key. This would return to me the user with the highest `userId`
