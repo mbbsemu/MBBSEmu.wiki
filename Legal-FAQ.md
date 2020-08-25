@@ -8,7 +8,7 @@ No! MBBSEmu consists only of clean-room engineered MIT License and MIT Licence c
 
 Yes. MBBSEmu is fully legal.
 
-Developers have not looked at The Major BBS, Worldgroup, or Btrieve source code (as it is not public). They have used the public documentation of Galacticomm, Microsoft, Actian/Pervasive/Novell, and Intel. They have also made many tests and test applications to understand how The MajorBBS & Worldgroup works. In fact, MBBSEmu does the same things that The MajorBBS & Worldgroup does but it does it differently as we don't have the same source code and it is all programmed by different developers. All code in MBBSEmu is released under the MIT License.
+Developers have not looked at The Major BBS, Worldgroup, or Btrieve source code (as it is not public). They have used the [public documentation](https://github.com/enusbaum/MBBSEmu/tree/master/documents) of Galacticomm, Microsoft, Actian/Pervasive/Novell, and Intel. They have also made many tests and test applications to understand how The MajorBBS & Worldgroup works. In fact, MBBSEmu does the same things that The MajorBBS & Worldgroup does but it does it differently as we don't have the same source code and it is all programmed by different developers. All code in MBBSEmu is released under the MIT License.
 
 ## What constitutes a Copyright violation?
 
