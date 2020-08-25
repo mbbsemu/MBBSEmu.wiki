@@ -12,7 +12,7 @@ Developers have not looked at The Major BBS, Worldgroup, or Btrieve source code 
 
 ## What constitutes a Copyright violation?
 
-A Copyright violation for software would be copying source code for the purpose of recreating a given work. Emulators do not violate Copyright as long as their source code hasn't been copied from the original software. 
+A Copyright violation for software would be copying source code for the purpose of recreating a given work. Emulators do not violate Copyright as long as their source code hasn't been copied from the original software or distribute unauthorized copies of a given original software.
 
 Prior cases related to the legality of Emulators in relation to Copyright law, see:
 
