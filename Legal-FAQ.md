@@ -14,7 +14,7 @@ Developers have not looked at The Major BBS, Worldgroup, or Btrieve source code 
 
 A Copyright violation for software would be copying source code for the purpose of recreating a given work. Emulators do not violate Copyright as long as their source code hasn't been copied from the original software or distribute unauthorized copies of a given original software.
 
-Prior cases related to the legality of Emulators in relation to Copyright law, see:
+For prior cases related to the legality of Emulators in relation to Copyright law, please see:
 
 * [Sega v. Accolade](https://en.wikipedia.org/wiki/Sega_v._Accolade)
 * [Sony Computer Entertainment Inc v. Connectix Corporation](https://caselaw.findlaw.com/us-9th-circuit/1452245.html)
