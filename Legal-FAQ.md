@@ -1,5 +1,5 @@
 ## What is MBBSEmu?
-MBBSEmu is an open-source effort to develop a quality runtime environment that is compatible with Galacticomm The Major BBS and Worldgroup applicationss.
+MBBSEmu is an open-source effort to develop a quality runtime environment that is compatible with Galacticomm's The Major BBS and Worldgroup applications.
 
 ## Is MBBSEmu based on Galacticomm's The MajorBBS or Worldgroup original source code?
 No! MBBSEmu consists only of clean-room engineered MIT License and MIT Licence compatible source code written in C#.
