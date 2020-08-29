@@ -12,6 +12,8 @@ _**Note**: Specifying `-C` will result in `-M` and `-P` being ignored._
 
 **`-P <modulePath>`** : Path to the Module being loaded
 
+**`-CONSOLE`** : Play locally on the console without having to Telnet! If you have it configured, MBBSEmu will still start the `Telnet` and `Rlogin` services in the background when you use the `-CONSOLE` option allowing your friends to join in as well. When you "Log Off", MBBSEmu will exit.
+
 **`-APIREPORT`** : Generates a JSON report file (`moduleIdentifier_api.json`) of the Imported Methods enumerated in the DLL's Imported Name Table. This helps identify APIs that MBBSEmu might be missing in libraries such as MAJORBBS, GSBL, PHAPI, etc.
 
 **`-DBRESET <password>`** : Resets the MBBSEmu SQLite database to a fresh state (only sysop, guest user) and sets the sysop password to the specified password. If a password is not specified, the user will be prompted to enter a new one before MBBSEmu starts.
