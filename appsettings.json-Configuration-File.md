@@ -32,6 +32,12 @@ The port numbers for the `Rlogin.PortPerModule` setting will start after `Rlogin
 
 **`Database.File`** : `string` : Filename of the SQLite database used by MBBSEmu for user account information
 
+**`ANSI.Login`** : `string` : Filename for a custom Login ANSI file (Displayed before sign in)
+
+**`ANSI.Logoff`** : `string` : Filename for a custom Logoff ANSI file (Displayed while logging off)
+
+**`ANSI.Signup`** : `string` : Filename for a custom Signup ANSI file (Displayed when creating an account)
+
 ## Example File
 
 ```json
@@ -46,6 +52,7 @@ The port numbers for the `Rlogin.PortPerModule` setting will start after `Rlogin
   "Rlogin.Port": "513",
   "Rlogin.RemoteIP": "127.0.0.1",
   "Rlogin.PortPerModule": "True",
-  "Database.File": "mbbsemu.db"
+  "Database.File": "mbbsemu.db",
+  "ANSI.Login" : "login.ans"
 }
 ```
