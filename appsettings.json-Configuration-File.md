@@ -38,6 +38,8 @@ The port numbers for the `Rlogin.PortPerModule` setting will start after `Rlogin
 
 **`ANSI.Signup`** : `string` : Filename for a custom Signup ANSI file (Displayed when creating an account)
 
+**`ANSI.Menu`** : `string` : Filename for a custom Main Menu ANSI file (Replaces default menu)
+
 ## Example File
 
 ```json
