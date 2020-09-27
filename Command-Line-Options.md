@@ -8,9 +8,11 @@ Below are the available command line options in MBBSEmu and their definitions.
 
 _**Note**: Specifying `-C` will result in `-M` and `-P` being ignored._
 
-**`-M <moduleIdentifier>`** : Module Identifier if loading only a single module
+**`-M <moduleIdentifier>`** : Module Identifier (Overrides -C)
 
-**`-P <modulePath>`** : Path to the Module being loaded
+**`-P <modulePath>`** : Path To Module (Overrides -C)
+
+**`-K <menukey>`** : Menu Option Key (A-Z, Overrides -C)
 
 **`-CONSOLE`** : Play locally on the console without having to Telnet! If you have it configured, MBBSEmu will still start the `Telnet` and `Rlogin` services in the background when you use the `-CONSOLE` option allowing your friends to join in as well. When you "Log Off", MBBSEmu will exit.
 
