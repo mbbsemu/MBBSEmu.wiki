@@ -23,6 +23,7 @@ Name | Offset | Data Type | Definition
 Page Length | `0x08` | `word` | Defined length of each `PAGE` (min. 512/max. 4096, must be multiple of 512) |
 Key Count | `0x14` | `word` | Total number of Keys defined |
 Record Length | `0x16` | `word` | Defined length of a Record (in bytes) |
+Physical Record Length | `0x18` | `word` | Physical spacing in bytes between Records in the database itself. At least as large as `Record Length`, and likely larger including whatever padding btrieve decides to use.
 Record Count | `0x1C` | `word` | Total number of Records across all `DATA` pages |
 
 Using the above, we can determine that `Page Count` is equal to `File Size / Page Length`.
