@@ -40,7 +40,8 @@ Total Records | `0x06` | `word` | Total Number of Records which implement/make u
 Attributes | `0x08` | `word` | Attributes Flag for the Key (table below)
 Offset | `0x14` | `word` | Offset within the record which the Key is located (more information below)
 Length | `0x16` | `word` | Length of the Key within the record
-Key Data Type | `0x1C` | `word` | Data Type of the Key (table below)
+Key Data Type | `0x1C` | `byte` | Data Type of the Key (table below)
+Null Value | `0x1D` | `byte` | For columns marked as allowing NULL (Integers), this value is used to represent NULL
 
 ### Key Attributes
 
