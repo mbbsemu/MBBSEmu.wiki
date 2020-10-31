@@ -43,7 +43,7 @@ The `attributes` field is analogous to the Btrieve attributes. [See here](https:
 
 The `data_type` field is analogous to the Btrieve data type. [See here](https://github.com/enusbaum/MBBSEmu/wiki/Btrieve-File-Format#key-data-types)
 
-The `offset` field is 0-based offset where the key data appears in the record.
+The `offset` field is the 0-based offset where the key data appears in the record.
 
 The `length` field is the length of the key data in bytes.
 
