@@ -43,4 +43,75 @@ The `attributes` field is analogous to the Btrieve attributes. [See here](https:
 
 The `data_type` field is analogous to the Btrieve data type. [See here](https://github.com/enusbaum/MBBSEmu/wiki/Btrieve-File-Format#key-data-types)
 
+The `offset` field is 0-based offset where the key data appears in the record.
 
+The `length` field is the length of the key data in bytes.
+
+The `null_value` field is the null value of the key, if the `attributes` specifies that the field is nullable.
+
+***
+
+There could be multiple rows in this table depending on how many keys are in the original Btrieve database.
+
+# The `data_t` table
+
+This table contains all the data/records in the database.
+
+The schema is dynamic based on the key, but always contains at least the following:
+
+`CREATE TABLE data_t(id INTEGER PRIMARY KEY, data BLOB NOT NULL, key_0 <type> |NOT NULL| |UNIQUE|, ..., key_n <type> |NOT NULL| |UNIQUE|);`
+
+The `id` field is the unique identifier of the data, corresponding to the physical offset in the original Btrieve database. Physical offset aren't imported so the `id` values you will see are typically autoincremented starting with 1. They just need to be unique from one another.
+
+The `data` field is the actual data for the record. Btrieve stores records as a blob of bytes and this is it. The key values are embedded inside this `data` field as well.
+
+Each `key_<number>` field corresponds to each unique key number in `keys_t` - one for each key. Depending on the key attributes, it could be `NOT NULL` or `UNIQUE`. This key value contains the raw key data to be used during queries. This data will match the data in the `data` field, and duplicates the data, but by having the data as a separate column in the database, we can query/sort on it, which is a key feature used by modules.
+
+# Caveats
+
+SQLite allows multiple processes to access a database at the same time, but MBBSEmu expects exclusive access. If you try to edit a SQLite database while MBBSEmu is running, MBBSEmu may crash and/or the modules may crash. To ensure safety, completely shutdown MBBSEmu before messing with the databases
+
+# Interoperability
+
+The databases created are standard sqlite databases, and as such can be modified by other programs. You can back them up or edit them as you see fit. The `sqlite3` program can open them up and inspect/edit them.
+
+Say you want to edit your character in MajorMUD. You can do that! Try this sample program which gives 1 copper, 1 silver, 1 gold and 1 platinum on MMUD 1.11g-WG
+
+```
+#!/usr/bin/python
+
+import sqlite3
+
+conn = sqlite3.connect('WCCUSERS.DB')
+
+c = conn.cursor()
+t = ('Paladine',)
+c.execute('SELECT data FROM data_t WHERE key_0=?', t)
+
+data = c.fetchone()
+
+print data[0]
+
+b = bytearray(data[0])
+b[0x60C] = 0;
+b[0x60D] = 0;
+b[0x60E] = 0;
+b[0x60F] = 0x1; # copper
+
+b[0x608] = 0;
+b[0x609] = 0;
+b[0x60A] = 0;
+b[0x60B] = 0x1; # silver
+
+b[0x607] = 0x1; # gold
+
+b[0x603] = 0x1; # platinum
+
+# and write it back
+t = (buffer(b), 'Paladine',)
+c = conn.cursor()
+c.execute('UPDATE data_t SET data=? WHERE key_0=?', t)
+conn.commit()
+```
+
+This program dumps out your user data, so you can pipe it to a file, and then edits your character and saves it. You'll have to execute the program when MBBSEmu is **offline**
