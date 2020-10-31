@@ -8,4 +8,5 @@
    * [Module Debugging](https://github.com/enusbaum/MBBSEmu/wiki/Module-Debugging)
    * [Btrieve File Format](https://github.com/enusbaum/MBBSEmu/wiki/Btrieve-File-Format)
 * Miscellaneous
+   * [SQLite Specifications](https://github.com/enusbaum/MBBSEmu/wiki/SQLite-database-specifications)
    * [Legal FAQ](https://github.com/enusbaum/MBBSEmu/wiki/Legal-FAQ)
