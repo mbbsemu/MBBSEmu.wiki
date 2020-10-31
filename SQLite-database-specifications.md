@@ -1,6 +1,6 @@
 MajorBBS & WorldGroup modules make heavy use of Btrieve databases.
 
-Before continuing, please read information about [Btrieve database format located here.](https://github.com/enusbaum/MBBSEmu/wiki/Btrieve-File-Format])
+Before continuing, please read information about the [Btrieve database format located here.](https://github.com/enusbaum/MBBSEmu/wiki/Btrieve-File-Format])
 
 # Conversion
 
@@ -17,7 +17,7 @@ This table contains metadata information about the file, analogous to the file h
 
 `CREATE TABLE metadata_t(record_length INTEGER NOT NULL, physical_record_length INTEGER NOT NULL, page_length INTEGER NOT NULL);`
 
-The `record_length` field is the length of all the records stored in the database, in the `data` column in `data_t` table.
+The `record_length` field is the length of all the records stored in the database, in the `data` column in the `data_t` table.
 
 The `physical_record_length` is the length of each physical record in the Btrieve file, and stored for informational purposes and not used by MBBSEmu.
 
