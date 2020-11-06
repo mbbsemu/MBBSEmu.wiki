@@ -49,11 +49,13 @@ The port numbers for the `Rlogin.PortPerModule` setting will start after `Rlogin
 ```json
 {
   "BBS.Title": "Example BBS",
+  "BBS.Channels": "4",
   "GSBL.Activation": "12345678",
   "GSBL.Activation.TSGARN": "87654321",
   "Module.DoLoginRoutine": "True",
   "Telnet.Enabled":  "True",
   "Telnet.Port": "23",
+  "Telnet.Heartbeat": "False",
   "Rlogin.Enabled": "True",
   "Rlogin.Port": "513",
   "Rlogin.RemoteIP": "127.0.0.1",
