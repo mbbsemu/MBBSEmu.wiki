@@ -6,6 +6,8 @@ MBBSEmu uses a standard JSON format Application Settings file for all configurat
 
 **`BBS.Title`** : `string` : Correlates to `MAJORBBS->bbsttl`. Some Modules make use of this configuration value to display the name of the Bulletin Board system to the users.
 
+**`BBS.Channels`** : `int` : Set the maximum number of channels (users) that can use the system simultaneously 
+
 **`Cleanup.Time`** : `string` : Sets the time of day (24-hour) when the "Nightly Cleanup" will execute. Example Format: `03:00` for 3AM
 
 **`GSBL.Activation`** : `string` : Correlates to `GSBL->bturno`. This is the registration # for your MajorBBS/Worldgroup instance and is used by many modules to generate a unique module registration/activation code for your Bulletin Board System.
@@ -19,6 +21,8 @@ Using this option, you're able to specify a unique `bturno` that the module will
 **`Telnet.Enabled`** : `bool` : Specifies if the Telnet Server is enabled
 
 **`Telnet.Port`** : `int` : Specifies which port the Telnet Server should bind to
+
+**`Telnet.Heartbeat`** : `bool` : Specifies if the Telnet Server should send a "heartbeat" to the client at a regular interval (NOTE: Can cause issues with MegaMud but help other clients that disconnect when there are extended periods of no activity)
 
 **`Rlogin.Enabled`** : `bool` : Specifies if the Rlogin Server is enabled
 
