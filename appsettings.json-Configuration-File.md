@@ -36,7 +36,7 @@ The port numbers for the `Rlogin.PortPerModule` setting will start after `Rlogin
 
 **`Database.File`** : `string` : Filename of the SQLite database used by MBBSEmu for user account information
 
-**`Account.DefaultKeys`** : `list` : List of keys (used for access to modules/features) to assign to every new account created (Examples: 'DEMO' and 'NORMAL') 
+**`Account.DefaultKeys`** : `list` : List of keys (used for access to modules/features) assigned to every new account created (Examples: 'DEMO' and 'NORMAL') 
 
 **`ANSI.Login`** : `string` : Filename for a custom Login ANSI file (Displayed before sign in)
 
